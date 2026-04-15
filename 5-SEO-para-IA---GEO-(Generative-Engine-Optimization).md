@@ -1,0 +1,1 @@
+SEO para IA / GEO (Generative Engine Optimization)
